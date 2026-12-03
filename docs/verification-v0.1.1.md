@@ -1,0 +1,4 @@
+# Verification v0.1.1 — 2026-12-03
+Published core Git blob SHA: 5825c141662b787e2ebfb3a35f6c76301bf61850 (matched locally using git hash-object). Node v22.16.0, OpenSSL 3.5.5, Linux x64. Local copy of licensed converter 5.0.0-audit-safe was supplied privately.
+Actual local smoke test: PASS 4096 randomized Base27 round trips; 32 ML-KEM-512 encapsulation/decapsulation rounds; 32 ML-DSA-44 sign/verify rounds including modified message rejection; original Vietnamese text and DNA envelope round-trip; 5 modified binary fields rejected; 4 modified fields re-signed and still rejected by KEM/AEAD; wrong recipient and sender keys rejected; converter selfTest returned true.
+This smoke test checks the published core, not a complete execution of the new public test file or browser UI. Historical v0.1.0 benchmark is separate. GitHub Actions status was not confirmed at this time. No official NIST ACVP, formal security proof or FIPS 140-3 certification.
