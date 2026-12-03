@@ -1,0 +1,2 @@
+# Previous private prototype v0.1.0
+Historical local Linux x64 run, Node v22.16.0 / OpenSSL 3.5.5: 30/30 functional groups, 23 converter self-checks, 4096 Base27 round trips, 5/5 HTTP checks. Not a CI result for the public revision. 20 measurements each, median/P95 ms: keygen 36.423/53.638; seal 18.357/22.020; open 17.628/21.559; Base27 64 KiB 7.189/13.564. CLI overhead included. No official PQC KAT or independent audit. Public tests skip converter-dependent group unless a licensed local copy is present.

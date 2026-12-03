@@ -1,0 +1,6 @@
+vendor/*
+!vendor/README.md
+*.pem
+*.key
+*.cvnpqc
+node_modules/

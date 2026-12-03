@@ -1,0 +1,12 @@
+{
+  "name": "b27-pqc-128",
+  "version": "0.1.1",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/core.test.cjs",
+    "start": "node src/server.cjs"
+  }
+}
