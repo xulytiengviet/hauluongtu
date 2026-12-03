@@ -1,12 +1,23 @@
 {
   "name": "b27-pqc-128",
-  "version": "0.1.1",
+  "version": "0.1.3",
   "private": true,
   "engines": {
     "node": ">=22"
   },
   "scripts": {
     "test": "node --test tests/core.test.cjs",
-    "start": "node src/server.cjs"
+    "start": "node src/server.cjs",
+    "cloud:build": "node scripts/cloud-build.cjs",
+    "cloud:dev": "npm run cloud:build && wrangler dev",
+    "cloud:deploy": "npm run cloud:build && wrangler deploy",
+    "cloud:test": "npm run cloud:build && node --test tests/cloud.test.mjs"
+  },
+  "dependencies": {
+    "@noble/post-quantum": "0.7.1",
+    "@noble/hashes": "2.2.0"
+  },
+  "devDependencies": {
+    "wrangler": "4.165.0"
   }
 }

@@ -4,3 +4,10 @@ vendor/*
 *.key
 *.cvnpqc
 node_modules/
+
+dist-cloud/
+worker/generated-converter.cjs
+worker/generated-meta.mjs
+.wrangler/
+.dev.vars*
+.env*

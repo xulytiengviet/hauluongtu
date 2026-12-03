@@ -31,3 +31,6 @@ Settings → Pages → Build and deployment → Deploy from a branch → main �
 
 ## Kiến trúc
 FIPS 203 ML-KEM-512, FIPS 204 ML-DSA-44, HKDF-SHA256, AES-256-GCM, SHA3-256. Base27 là mã truyền tải; Ring108/TLWE/GF(27) là hướng nghiên cứu, chưa chứng minh an toàn. Không tuyên bố chứng nhận FIPS 140-3 hay mức bảo mật 128 bit của toàn hệ thống.
+
+## Cloud Studio v0.1.3
+[Triển khai Cloudflare Workers](docs/cloudflare.md) · [Cloud Studio](cloud-studio.html). ML-KEM-512 và ML-DSA-44 thực qua noble, không gọi OpenSSL CLI. `npm install`, `npm run cloud:test`, `npm run cloud:dev` hoặc `npm run cloud:deploy`. Public build thiếu converter → DNA SKIP; private deploy cần converter được cấp quyền. Cloud lab stateless, khác wire v1, chưa chứng nhận/kiểm toán. Không dùng dữ liệu thật.
