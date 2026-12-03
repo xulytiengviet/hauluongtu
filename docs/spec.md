@@ -6,3 +6,6 @@ Envelope is a fixed ordered JSON array of version, profile, codec, codecHash, re
 Threat model: tampered wire, wrong keys, altered metadata. Not yet addressed: replay, key lifecycle, multi-user trust, side channels, secure deletion, supply-chain audit, ACVP, formal proofs. Private keys and secrets pass through temporary files; do not use for sensitive data. No TLWE security claim.
 Roadmap: binary framing, Rust/WASM, interoperability, ACVP, independent cryptanalysis, FPGA/ESP32-S3. No proprietary converter redistribution.
 References: https://csrc.nist.gov/pubs/fips/203/final ; https://csrc.nist.gov/pubs/fips/204/final .
+
+## Đặc tả và chuẩn hóa 0.1.2
+See [algorithm profile](algorithm.md) and [NIST compliance matrix](nist-compliance.md). No changes to wire v1 or cryptographic implementation in this documentation revision. Minimum fixed overhead 768+2420+12+16=3216 bytes (before framing, metadata and payload). Raw key sizes are distinct from PEM/DER.

@@ -1,7 +1,16 @@
 # CVNSS4.0-PQC · B27-PQC-128
-Prototype nghiên cứu v0.1.1 — DNA ký hiệu tiếng Việt, Base27, tam phân và mật mã hậu lượng tử. Không sử dụng cho dữ liệu nhạy cảm trước kiểm toán độc lập.
+Đặc tả v0.1.2 / prototype nghiên cứu v0.1.1 — DNA ký hiệu tiếng Việt, Base27, tam phân và mật mã hậu lượng tử. Không sử dụng cho dữ liệu nhạy cảm trước kiểm toán độc lập.
 
 [Trang GitHub Pages (sau khi bật)](https://xulytiengviet.github.io/hauluongtu/) · [Đặc tả](docs/spec.md) · [Benchmark lịch sử](docs/benchmark.md)
+
+## Định danh và chuẩn hóa
+B27-PQC-128 là cryptographic suite tích hợp CVNSS4.0 DNA, Base27 và balanced ternary với ML-KEM-512 category 1 và ML-DSA-44 category 2; không phải primitive mới được NIST phê duyệt. Tên 128 không chứng minh mức an toàn toàn hệ thống.
+
+- [Giới thiệu thuật toán, kiến trúc, ưu nhược, áp dụng](docs/algorithm.md)
+- [Ma trận NIST và cổng nghiệm thu Stable](docs/nist-compliance.md)
+- [Security policy](SECURITY.md)
+
+Không tuyên bố NIST compliant/validated trước khi có bằng chứng phù hợp. Đợt cập nhật này chỉ thay đặc tả và trang giới thiệu, giữ nguyên code mật mã và wire v1.
 
 ## Chạy
 Node.js >=22, OpenSSL >=3.5. Không cần thư viện npm.
